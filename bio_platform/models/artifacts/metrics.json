@@ -1,0 +1,17 @@
+{
+  "roc_auc_holdout": 0.5661846496106785,
+  "roc_auc_cv_mean": 0.5944317142504016,
+  "roc_auc_cv_std": 0.03886579378118318,
+  "accuracy": 0.55,
+  "f1": 0.5714285714285714,
+  "n_train": 240,
+  "n_test": 60,
+  "features": [
+    "biomarker_1",
+    "biomarker_2"
+  ],
+  "feature_importances": {
+    "biomarker_1": 0.531768207002907,
+    "biomarker_2": 0.4682317929970931
+  }
+}
